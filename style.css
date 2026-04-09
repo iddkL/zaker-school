@@ -111,3 +111,12 @@ th {
     background-color: #ddd;
     font-weight: bold;
 }
+.foter{
+            font-size: 20px;
+            color: rgb(0, 0, 0);
+            text-shadow: 3px 3px 5px rgba(255, 255, 255, 0.3);
+            background-color: rgba(255, 255, 255, 0.74);
+            padding: 7px;
+
+
+        }
